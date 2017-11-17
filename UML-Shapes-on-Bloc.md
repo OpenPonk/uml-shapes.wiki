@@ -1,1 +1,159 @@
-Welcome to the uml-shapes wiki!
+# (UML) Shapes in Bloc
+
+
+## Shapes
+
+### Layouting Within Shapes
+
+- [ ] Layouting Within Shapes
+
+![](figures/class-box.png)
+
+* independent font sizes and styles
+* independent text alignment
+* compartments separated by horizontal lines
+* the outer box can be resized
+
+### Shapes Within Shapes
+
+- [ ] Shapes Within Shapes (also dynamically added and removed)
+
+![](figures/compartments.png)
+![](figures/statemachine.png)
+
+## Lines
+
+### Line Manual Routing
+
+- [ ] Movable endpoints
+
+![](figures/movable-endpoints.png)
+
+- [ ] Segmented line
+
+![](figures/segmented-line.png)
+
+- [ ] Self-edge (rectangular and circular/bezier)
+
+### Line End Markers
+
+- [ ] Line end markers
+
+(non-exhaustive list; also confusing names for arrows :))
+![](figures/line-end-markers.png)
+![](figures/custom-markers.png)
+
+- [ ] Combination of markers
+
+![](figures/multiple-markers.png)
+
+- [ ] Markers anywhere on the line
+
+![](figures/line-markers-any.png)
+
+### Line Ends Follow Shape
+
+- [ ] Line Ends Follow Shape - rectangle, ellipse, rectangle with rounded corners
+- [ ] Line Ends Follow Shape - arbitrary shapes
+
+![](figures/lines-follow-shape.png)
+
+### Styled Lines
+
+
+- [ ] Styled Lines - Color, Thickness
+- [ ] Styled Lines - Dashes
+
+![](figures/styled-lines.png)
+
+### Line Labels
+
+- [ ] Line Labels
+- [ ] Line Labels do not overlap other labels or shapes when possible
+
+![](figures/line-labels.png)
+
+### Lines Between Lines
+
+- [ ] Lines Between Lines (with labels)
+
+![](figures/line-between-lines-1.png)
+![](figures/line-between-lines-2.png)
+![](figures/line-between-lines-3.png)
+
+### Line To Line
+
+- [ ] Line To Line
+
+![](figures/line-to-line.png)
+
+### Unified Lines
+
+- [ ] Unified Lines
+- [ ] Unified Lines with labels
+
+![](figures/unified-lines.png)
+
+### Lines Across Boundaries
+
+- [ ] Lines Across Boundaries
+
+(e.g. `/t2`)
+![](figures/statemachine.png)
+
+
+## Interactions
+
+### Dragging
+
+- [ ] Draggable Elements (normal)
+
+- [ ] Grid-constrained
+
+![](figures/grid-draggable.png)
+
+- [ ] Outline dragging
+
+![](figures/ghost-draggable.png)
+
+### Resizable Elements
+
+- [ ] Resizable Elements
+- [ ] Custom Cursors
+
+![](figures/resizable.png)
+
+### Selectable Elements
+
+- [ ] Selectable Elements
+
+![](figures/selectable-elements.png)
+
+### Marquee Selection
+
+- [ ] Marquee Selection
+
+![](figures/marquee-selection.png)
+
+## Advanced
+
+- [ ] Canvas Preview/Minimap
+
+![](figures/canvas-preview.png)
+
+### Drag And Drop
+
+
+- [ ] Pickable/Droppable Elements
+
+![](figures/dnd/dnd.gif)
+
+
+### In-place Text Editing
+
+- [ ] In-place Text Editing
+
+![](figures/editable-text-1.png)
+![](figures/editable-text-2.png)
+![](figures/editable-text-3.png)
+![](figures/editable-text-4.png)
