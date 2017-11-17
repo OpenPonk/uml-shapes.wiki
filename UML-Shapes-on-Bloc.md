@@ -1,6 +1,33 @@
 # (UML) Shapes in Bloc
 
 
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [(UML) Shapes in Bloc](#uml-shapes-in-bloc)
+	- [Shapes](#shapes)
+		- [Layouting Within Shapes](#layouting-within-shapes)
+		- [Shapes Within Shapes](#shapes-within-shapes)
+	- [Lines](#lines)
+		- [Line Manual Routing](#line-manual-routing)
+		- [Line End Markers](#line-end-markers)
+		- [Line Ends Follow Shape](#line-ends-follow-shape)
+		- [Styled Lines](#styled-lines)
+		- [Line Labels](#line-labels)
+		- [Lines Between Lines](#lines-between-lines)
+		- [Line To Line](#line-to-line)
+		- [Unified Lines](#unified-lines)
+		- [Lines Across Boundaries](#lines-across-boundaries)
+	- [Interactions](#interactions)
+		- [Dragging](#dragging)
+		- [Resizable Elements](#resizable-elements)
+		- [Selectable Elements](#selectable-elements)
+		- [Marquee Selection](#marquee-selection)
+	- [Advanced](#advanced)
+		- [Drag And Drop](#drag-and-drop)
+		- [In-place Text Editing](#in-place-text-editing)
+
+<!-- /TOC -->
+
 ## Shapes
 
 ### Layouting Within Shapes
