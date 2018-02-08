@@ -22,6 +22,9 @@
 		- [Resizable Elements](#resizable-elements)
 		- [Selectable Elements](#selectable-elements)
 		- [Marquee Selection](#marquee-selection)
+	- [View](#view)
+		- [Zooming](#zooming)
+		- [Panning](#panning)
 	- [Advanced](#advanced)
 		- [Drag And Drop](#drag-and-drop)
 		- [In-place Text Editing](#in-place-text-editing)
@@ -32,7 +35,7 @@
 
 ### Layouting Within Shapes
 
-- [ ] Layouting Within Shapes
+- [x] Layouting Within Shapes
 
 ![](figures/class-box.png)
 
@@ -43,7 +46,7 @@
 
 ### Shapes Within Shapes
 
-- [ ] Shapes Within Shapes (also dynamically added and removed)
+- [x] Shapes Within Shapes (also dynamically added and removed)
 
 ![](figures/compartments.png)
 ![](figures/statemachine.png)
@@ -88,8 +91,8 @@
 ### Styled Lines
 
 
-- [ ] Styled Lines - Color, Thickness
-- [ ] Styled Lines - Dashes
+- [x] Styled Lines - Color, Thickness
+- [x] Styled Lines - Dashes
 
 ![](figures/styled-lines.png)
 
@@ -133,7 +136,7 @@
 
 ### Dragging
 
-- [ ] Draggable Elements (normal)
+- [x] Draggable Elements (within parent)
 
 - [ ] Grid-constrained
 
@@ -145,14 +148,14 @@
 
 ### Resizable Elements
 
-- [ ] Resizable Elements
+- [x] Resizable Elements
 - [ ] Custom Cursors
 
 ![](figures/resizable.png)
 
 ### Selectable Elements
 
-- [ ] Selectable Elements
+- [x] Selectable Elements
 
 ![](figures/selectable-elements.png)
 
@@ -161,6 +164,11 @@
 - [ ] Marquee Selection
 
 ![](figures/marquee-selection.png)
+
+## View
+
+- [ ] Zooming
+- [ ] Panning
 
 ## Advanced
 
